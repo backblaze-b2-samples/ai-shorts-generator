@@ -48,6 +48,7 @@ jobs:
 
       - name: Set up pnpm
         if: ${{ hashFiles('apps/web/package.json') != '' }}
+        # Switch back to pnpm/action-setup once its publisher is verified on the Marketplace.
         run: npm install --global pnpm@10.24.0
 
       - name: Install frontend dependencies
